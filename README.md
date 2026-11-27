@@ -1,6 +1,5 @@
-# DeployNest Full-Stack Demo
+# DeployNest demo frontend
 
-The DeployNest demonstration uses two independently deployable GitHub branches.
+Approve this source with the Vite preset. Publish it at `https://fullstack-web.apps.deploynest.site`. It calls the Express status route at `https://fullstack-api.apps.deploynest.site/api/status` from the browser.
 
-- `deploynest-demo-web` contains the React/Vite frontend.
-- `deploynest-demo-api` contains the Express API and its runtime configuration instructions.
+For local development, set `VITE_API_ORIGIN` before running `npm run dev`. Configure the API's `DEMO_WEB_ORIGIN` to match the browser's origin.
