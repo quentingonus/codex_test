@@ -1,0 +1,14 @@
+{
+  "name": "deploynest-nuxt-ssr",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "nuxt build" },
+  "dependencies": {
+    "nuxt": "4.7.1",
+    "vue": "3.5.46"
+  },
+  "overrides": {
+    "readdir-glob": { "minimatch": "11.0.10" }
+  }
+}
