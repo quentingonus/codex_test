@@ -1,3 +1,5 @@
+import { json } from '@remix-run/node';
+
 export function loader() {
-  return Response.json({ status: 'ok' });
+  return json({ status: 'ok' });
 }
