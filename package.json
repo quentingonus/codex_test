@@ -1,0 +1,9 @@
+{
+  "name": "deploynest-fixture-xmcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "XMCP_TELEMETRY_DISABLED=1 xmcp build" },
+  "dependencies": { "xmcp": "1.13.4", "zod": "4.6.7" },
+  "devDependencies": { "@xmcp-dev/compiler": "1.13.4", "typescript": "6.0.3" }
+}
