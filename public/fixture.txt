@@ -1,0 +1,1 @@
+React Router SSR fixture public asset.
