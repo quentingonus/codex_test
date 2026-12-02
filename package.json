@@ -1,0 +1,16 @@
+{
+  "name": "deploynest-fixture-sapper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "sapper build && cp -R static __sapper__/build/static" },
+  "dependencies": { "polka": "0.5.2", "sirv": "3.0.2" },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "22.0.2",
+    "@rollup/plugin-node-resolve": "13.3.0",
+    "@rollup/plugin-replace": "4.0.0",
+    "rollup": "2.80.0",
+    "rollup-plugin-svelte": "7.2.3",
+    "sapper": "0.29.3",
+    "svelte": "3.59.2"
+  }
+}
