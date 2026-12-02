@@ -1,0 +1,1 @@
+SvelteKit SSR fixture public asset.
