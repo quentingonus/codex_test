@@ -1,0 +1,8 @@
+{
+  "name": "deploynest-fixture-elysia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "bun server.js" },
+  "dependencies": { "elysia": "1.4.32" }
+}
