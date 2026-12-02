@@ -1,0 +1,9 @@
+{
+  "name": "deploynest-fixture-vite-nitro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "vite build" },
+  "dependencies": { "nitro": "3.0.261103-rc" },
+  "devDependencies": { "vite": "8.4.1" }
+}

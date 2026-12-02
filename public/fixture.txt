@@ -1,0 +1,1 @@
+Vite with Nitro fixture public asset.
