@@ -1,0 +1,4 @@
+baseURL = "/"
+locale = "en"
+title = "DeployNest Hugo fixture"
+disableKinds = ["taxonomy", "term"]
