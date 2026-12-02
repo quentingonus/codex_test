@@ -1,0 +1,8 @@
+{
+  "name": "deploynest-fixture-vitepress",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "vitepress build" },
+  "devDependencies": { "vitepress": "1.6.4" }
+}
