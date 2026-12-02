@@ -1,0 +1,13 @@
+{
+  "name": "deploynest-fixture-hexo",
+  "version": "1.0.0",
+  "private": true,
+  "hexo": { "version": "8.1.2" },
+  "scripts": { "build": "hexo generate" },
+  "dependencies": {
+    "hexo": "8.1.2",
+    "hexo-cli": "4.3.2",
+    "hexo-renderer-ejs": "2.0.0",
+    "hexo-renderer-marked": "7.0.1"
+  }
+}
