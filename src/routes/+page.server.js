@@ -1,5 +1,5 @@
-import { env } from '$env/dynamic/private';
+import { FIXTURE_MESSAGE } from '$app/env/private';
 
 export function load() {
-  return { message: env.FIXTURE_MESSAGE };
+  return { message: FIXTURE_MESSAGE };
 }
