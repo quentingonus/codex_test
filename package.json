@@ -1,0 +1,11 @@
+{
+  "name": "deploynest-fixture-docusaurus-1",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "DOCUSAURUS_TELEMETRY_DISABLED=1 docusaurus-build && mv build/fixture dist" },
+  "dependencies": {
+    "docusaurus": "1.14.7",
+    "react": "16.14.0",
+    "react-dom": "16.14.0"
+  }
+}
