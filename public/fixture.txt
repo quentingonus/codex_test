@@ -1,0 +1,1 @@
+Next.js Static Export fixture public asset.
