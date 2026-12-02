@@ -7,5 +7,5 @@ export default defineUserConfig({
   bundler: viteBundler({
     viteOptions: { environments: { ssr: { resolve: { noExternal: true } } } },
   }),
-  theme: defaultTheme({ notFound: ['VuePress fixture page missing'] }),
+  theme: defaultTheme({ notFound: { title: 'VuePress fixture page missing' } }),
 });
