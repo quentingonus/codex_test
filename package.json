@@ -1,0 +1,7 @@
+{
+  "name": "deploynest-fixture-parcel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "parcel build index.html guide.html 404.html --dist-dir dist && cp fixture.txt dist/" },
+  "devDependencies": { "parcel": "2.16.4" }
+}
