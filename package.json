@@ -1,0 +1,7 @@
+{
+  "name": "deploynest-fixture-brunch",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "brunch build" },
+  "devDependencies": { "brunch": "4.0.2" }
+}
