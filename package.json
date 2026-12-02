@@ -1,0 +1,13 @@
+{
+  "name": "deploynest-fixture-vuepress",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "vuepress build docs" },
+  "devDependencies": {
+    "vuepress": "2.0.0-rc.33",
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "@vuepress/theme-default": "2.0.0-rc.142",
+    "vue": "3.5.46"
+  }
+}
