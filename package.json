@@ -1,0 +1,26 @@
+{
+  "name": "deploynest-fixture-dojo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "NODE_OPTIONS=--openssl-legacy-provider dojo build app --mode dist && cp public/fixture.txt output/dist/"
+  },
+  "dependencies": {
+    "@dojo/framework": "8.0.0"
+  },
+  "devDependencies": {
+    "@dojo/cli": "8.0.0",
+    "@dojo/cli-build-app": "8.0.0",
+    "typescript": "3.9.10"
+  },
+  "overrides": {
+    "@dojo/cli-build-app": {
+      "postcss": "8.5.34",
+      "@parcel/watcher": "2.6.0",
+      "webpack": "4.47.0"
+    },
+    "acorn-dynamic-import": {
+      "acorn": "7.4.1"
+    }
+  }
+}
