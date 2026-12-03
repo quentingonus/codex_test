@@ -1,0 +1,8 @@
+{
+  "name": "deploynest-fixture-gridsome",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "NODE_OPTIONS=--openssl-legacy-provider gridsome build" },
+  "dependencies": { "gridsome": "0.7.23" },
+  "overrides": { "sharp": "0.34.5" }
+}
