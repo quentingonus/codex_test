@@ -1,0 +1,18 @@
+{
+  "name": "deploynest-fixture-blitz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "blitz codegen && next build --webpack"
+  },
+  "dependencies": {
+    "@blitzjs/next": "3.0.2",
+    "@blitzjs/rpc": "3.0.2",
+    "@tanstack/query-core": "5.51.1",
+    "blitz": "3.0.2",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tslog": "4.9.0"
+  }
+}
