@@ -1,0 +1,1 @@
+Gatsby dynamic fixture public asset.
