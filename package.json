@@ -1,0 +1,27 @@
+{
+  "name": "deploynest-fixture-scully",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "ng build && node prerender.mjs"
+  },
+  "dependencies": {
+    "@angular/core": "22.3.0",
+    "@angular/common": "22.3.0",
+    "@angular/compiler": "22.3.0",
+    "@angular/platform-browser": "22.3.0",
+    "@angular/router": "22.3.0",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1"
+  },
+  "devDependencies": {
+    "@angular/build": "22.3.0",
+    "@angular/cli": "22.3.0",
+    "@angular/compiler-cli": "22.3.0",
+    "typescript": "6.0.3",
+    "@scullyio/scully": "2.1.41",
+    "@scullyio/scully-plugin-puppeteer": "2.1.41",
+    "@sparticuz/chromium": "140.0.0"
+  }
+}
