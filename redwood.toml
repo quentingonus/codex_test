@@ -1,0 +1,5 @@
+[web]
+  title = "Redwood fixture"
+  apiUrl = "/api"
+[browser]
+  open = false
